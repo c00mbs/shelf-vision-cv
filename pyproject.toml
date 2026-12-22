@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shelf-vision-cv"
-version = "0.1.0"
+version = "0.2.0"
 description = "Classical computer vision from scratch in pure Python: Netpbm I/O, convolution, Otsu thresholding, connected components, NCC template matching, synthetic shelf scenes."
 readme = "README.md"
 requires-python = ">=3.10"

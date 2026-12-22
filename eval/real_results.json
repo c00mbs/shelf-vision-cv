@@ -1,0 +1,269 @@
+{
+  "real_photos": {
+    "otsu": {
+      "images": 81,
+      "failures": {
+        "plausible": 53,
+        "merged_mass": 9,
+        "zero_boxes": 19
+      },
+      "failures_by_category": {
+        "Fruit": {
+          "plausible": 17,
+          "merged_mass": 6,
+          "zero_boxes": 5
+        },
+        "Packages": {
+          "plausible": 18,
+          "zero_boxes": 11,
+          "merged_mass": 2
+        },
+        "Vegetables": {
+          "zero_boxes": 3,
+          "plausible": 18,
+          "merged_mass": 1
+        }
+      },
+      "median_boxes": 1,
+      "mean_boxes": 2.06,
+      "median_coverage": 0.4822,
+      "audit_flag_rate": 0.2346,
+      "runtime_ms_median": 39.08
+    },
+    "adaptive": {
+      "images": 81,
+      "failures": {
+        "plausible": 72,
+        "zero_boxes": 9
+      },
+      "failures_by_category": {
+        "Fruit": {
+          "plausible": 28
+        },
+        "Packages": {
+          "zero_boxes": 6,
+          "plausible": 25
+        },
+        "Vegetables": {
+          "zero_boxes": 3,
+          "plausible": 19
+        }
+      },
+      "median_boxes": 3,
+      "mean_boxes": 4.8,
+      "median_coverage": 0.3826,
+      "audit_flag_rate": 0.1111,
+      "runtime_ms_median": 38.61
+    },
+    "adaptive+closing": {
+      "images": 81,
+      "failures": {
+        "plausible": 67,
+        "zero_boxes": 14
+      },
+      "failures_by_category": {
+        "Fruit": {
+          "plausible": 28
+        },
+        "Packages": {
+          "plausible": 21,
+          "zero_boxes": 10
+        },
+        "Vegetables": {
+          "zero_boxes": 4,
+          "plausible": 18
+        }
+      },
+      "median_boxes": 2,
+      "mean_boxes": 2.88,
+      "median_coverage": 0.4113,
+      "audit_flag_rate": 0.1728,
+      "runtime_ms_median": 49.86
+    }
+  },
+  "synthetic": {
+    "clean": {
+      "otsu": {
+        "tp": 338,
+        "fp": 0,
+        "fn": 1,
+        "images": 20,
+        "precision": 1.0,
+        "recall": 0.9971
+      },
+      "adaptive": {
+        "tp": 330,
+        "fp": 10,
+        "fn": 9,
+        "images": 20,
+        "precision": 0.9706,
+        "recall": 0.9735
+      },
+      "adaptive+closing": {
+        "tp": 338,
+        "fp": 3,
+        "fn": 1,
+        "images": 20,
+        "precision": 0.9912,
+        "recall": 0.9971
+      }
+    },
+    "gradient_80": {
+      "otsu": {
+        "tp": 292,
+        "fp": 0,
+        "fn": 47,
+        "images": 20,
+        "precision": 1.0,
+        "recall": 0.8614
+      },
+      "adaptive": {
+        "tp": 330,
+        "fp": 9,
+        "fn": 9,
+        "images": 20,
+        "precision": 0.9735,
+        "recall": 0.9735
+      },
+      "adaptive+closing": {
+        "tp": 338,
+        "fp": 3,
+        "fn": 1,
+        "images": 20,
+        "precision": 0.9912,
+        "recall": 0.9971
+      }
+    },
+    "occluders_2": {
+      "otsu": {
+        "tp": 322,
+        "fp": 6,
+        "fn": 17,
+        "images": 20,
+        "precision": 0.9817,
+        "recall": 0.9499
+      },
+      "adaptive": {
+        "tp": 318,
+        "fp": 14,
+        "fn": 21,
+        "images": 20,
+        "precision": 0.9578,
+        "recall": 0.9381
+      },
+      "adaptive+closing": {
+        "tp": 327,
+        "fp": 4,
+        "fn": 12,
+        "images": 20,
+        "precision": 0.9879,
+        "recall": 0.9646
+      }
+    },
+    "salt_1pct": {
+      "otsu": {
+        "tp": 337,
+        "fp": 0,
+        "fn": 2,
+        "images": 20,
+        "precision": 1.0,
+        "recall": 0.9941
+      },
+      "adaptive": {
+        "tp": 331,
+        "fp": 13,
+        "fn": 8,
+        "images": 20,
+        "precision": 0.9622,
+        "recall": 0.9764
+      },
+      "adaptive+closing": {
+        "tp": 338,
+        "fp": 2,
+        "fn": 1,
+        "images": 20,
+        "precision": 0.9941,
+        "recall": 0.9971
+      }
+    }
+  },
+  "decision_cost_pooled_synthetic": {
+    "1.0": {
+      "costs_per_image": {
+        "otsu": 0.912,
+        "adaptive": 1.163,
+        "adaptive+closing": 0.338
+      },
+      "best": "adaptive+closing"
+    },
+    "2.0": {
+      "costs_per_image": {
+        "otsu": 1.75,
+        "adaptive": 1.75,
+        "adaptive+closing": 0.525
+      },
+      "best": "adaptive+closing"
+    },
+    "5.0": {
+      "costs_per_image": {
+        "otsu": 4.263,
+        "adaptive": 3.513,
+        "adaptive+closing": 1.087
+      },
+      "best": "adaptive+closing"
+    },
+    "10.0": {
+      "costs_per_image": {
+        "otsu": 8.45,
+        "adaptive": 6.45,
+        "adaptive+closing": 2.025
+      },
+      "best": "adaptive+closing"
+    },
+    "20.0": {
+      "costs_per_image": {
+        "otsu": 16.825,
+        "adaptive": 12.325,
+        "adaptive+closing": 3.9
+      },
+      "best": "adaptive+closing"
+    }
+  },
+  "temporal_lighting_drift_recall": [
+    {
+      "gradient": 0,
+      "otsu": 0.9942,
+      "adaptive+closing": 0.9942
+    },
+    {
+      "gradient": 20,
+      "otsu": 0.9474,
+      "adaptive+closing": 0.9942
+    },
+    {
+      "gradient": 40,
+      "otsu": 0.9064,
+      "adaptive+closing": 1.0
+    },
+    {
+      "gradient": 60,
+      "otsu": 0.8713,
+      "adaptive+closing": 0.9942
+    },
+    {
+      "gradient": 80,
+      "otsu": 0.8304,
+      "adaptive+closing": 0.9942
+    },
+    {
+      "gradient": 100,
+      "otsu": 0.7953,
+      "adaptive+closing": 0.9942
+    },
+    {
+      "gradient": 120,
+      "otsu": 0.7135,
+      "adaptive+closing": 0.9942
+    }
+  ]
+}

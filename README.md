@@ -2,9 +2,12 @@
 
 Classical computer vision implemented from scratch in pure Python
 (standard library only, no numpy/OpenCV): Netpbm image I/O, convolution
-kernels, Otsu thresholding, connected-components labelling, normalized
-cross-correlation template matching, and a seeded synthetic retail-shelf
-scene generator with exact ground-truth boxes.
+kernels, Otsu and adaptive (local-mean) thresholding, morphological
+closing, connected-components labelling, normalized cross-correlation
+template matching, a seeded synthetic retail-shelf scene generator with
+exact ground-truth boxes, and a real-photo evaluation on 81
+licence-clean grocery-store photographs (Grocery Store Dataset, MIT)
+with failure-mode analysis and decision-cost modelling (v0.2).
 
 The point is inspectability. Every stage of the detection pipeline —
 blur, threshold, components, box filtering — is small, readable code
@@ -29,17 +32,21 @@ src/shelf_vision/
   components.py  two-pass union-find labelling, Box geometry + IoU
   template.py    normalized cross-correlation matching + NMS
   synthetic.py   seeded shelf-scene generator (SYNTHETIC data, ground truth)
-  detect.py      pipeline: Gaussian blur -> Otsu -> components -> box filters
+  adaptive.py    integral image, local-mean threshold, dilate/erode/closing
+  detect.py      pipeline: blur -> Otsu|adaptive -> components -> box filters
                  + greedy IoU matching for evaluation
+  decision.py    audit-flag rule + FP/FN decision-cost sweep
+  realdata.py    real-photo sample loader + failure taxonomy
   config.py      strict JSON config validation (unknown keys are errors)
   __main__.py    CLI: detect in a PGM/PPM, print boxes as JSON
-eval/            labelled synthetic dataset manifest + run_eval.py
-tests/           26 tests importing the real modules
-docs/            METHODOLOGY.md, EVAL_RESULTS.md
+data/real_sample/ 81 real grocery photos (MIT, NOTICE.md) + manifest
+eval/            synthetic eval + run_real_eval.py (real/decision/drift)
+tests/           38 tests importing the real modules
+docs/            METHODOLOGY.md, EVAL_RESULTS.md, REAL_DATA_RESULTS.md
 ```
 
-Detection pipeline: Gaussian blur → Otsu threshold (bright foreground)
-→ 4-connected components → filters on area, width, height, and fill
+Detection pipeline: Gaussian blur → threshold (Otsu global, or adaptive
+local-mean with optional morphological closing) → 4-connected components → filters on area, width, height, and fill
 ratio (solid rectangles vs noise blobs) → bounding boxes sorted by
 position.
 
@@ -62,6 +69,7 @@ PYTHONPATH=src python3 -m shelf_vision scene.pgm --config config.example.json
 pip install pytest
 python3 -m pytest tests/ -q
 python3 eval/run_eval.py
+python3 eval/run_real_eval.py   # real photos + decision cost + drift
 ```
 
 Library use:
@@ -104,13 +112,28 @@ threshold is the wrong tool for uneven lighting, which is exactly
 where adaptive thresholding or NCC template matching (included here)
 earn their place.
 
+## Real-photo results (v0.2) — failure prevalence, not accuracy
+
+81 real grocery-store photos (Grocery Store Dataset test split, MIT;
+one per fine class, 96×96 grayscale). The source has class labels but
+**no box ground truth**, so real-photo precision/recall cannot be
+computed and is not claimed. Measured instead: operational failure
+modes and audit workload. Adaptive thresholding cuts zero-box failures
+19 → 9 and audit-flag rate 0.235 → 0.111 vs Otsu; closing helps
+synthetic scenes (gradient recall 0.861 → 0.997, cheapest at every
+FP:FN cost ratio) but *hurts* real photos (zero-box 9 → 14, printed
+packaging). Temporal lighting-drift sequence: Otsu recall rots
+0.994 → 0.714 as gradient ramps 0 → 120; adaptive+closing stays
+≥ 0.994. Full tables and failure analysis: `docs/REAL_DATA_RESULTS.md`.
+
 ## Limits (read before believing anything)
 
-- **All evaluation data is synthetic** — bright rectangles on a dark
+- **Accuracy numbers are synthetic-only** — bright rectangles on a dark
   background with controlled degradations. Precision near 1.0 says the
   pipeline works when foreground/background are separable by
-  brightness; it says nothing about real store photographs, where
-  packaging, reflections, perspective, and clutter dominate.
+  brightness. Real photos are evaluated for failure prevalence only
+  (above); packaging, reflections, perspective, and clutter dominate
+  there, and printed cartons are the hardest measured category.
 - Assumes products are brighter than the background and roughly
   rectangular and axis-aligned. No rotation, scale-space, or learned
   features.

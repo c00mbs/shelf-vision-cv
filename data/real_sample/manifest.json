@@ -1,0 +1,821 @@
+{
+  "dataset": "Grocery Store Dataset (Klasson, Zhang & Kjellstrom, WACV 2019)",
+  "source_url": "https://github.com/marcusklasson/GroceryStoreDataset",
+  "license": "MIT (see NOTICE.md)",
+  "split": "test (dataset's own split; first image per fine class, sorted by path)",
+  "transform": "grayscale, resized to 96x96, ASCII PGM (P2)",
+  "box_ground_truth": null,
+  "note": "Class labels only -- no bounding boxes exist in the source dataset. Real-photo results are failure-mode prevalence, never precision/recall.",
+  "images": [
+    {
+      "file": "fruit_anjou.pgm",
+      "category": "Fruit",
+      "fine_class": "Anjou",
+      "coarse_class": "Pear",
+      "fine_label": 20,
+      "coarse_label": 13,
+      "source_path": "test/Fruit/Pear/Anjou/Anjou_001.jpg",
+      "source_sha256": "de261cde5fe72d2c8ccaad6e91c6c043871a3c149da00c84ac73ddac2ddf17fd"
+    },
+    {
+      "file": "fruit_avocado.pgm",
+      "category": "Fruit",
+      "fine_class": "Avocado",
+      "coarse_class": "Fruit",
+      "fine_label": 5,
+      "coarse_label": 1,
+      "source_path": "test/Fruit/Avocado/Avocado_001.jpg",
+      "source_sha256": "03901190f6b2975927a27e881f0b63fda7ebcd93273a6920909bd10126911f81"
+    },
+    {
+      "file": "fruit_banana.pgm",
+      "category": "Fruit",
+      "fine_class": "Banana",
+      "coarse_class": "Fruit",
+      "fine_label": 6,
+      "coarse_label": 2,
+      "source_path": "test/Fruit/Banana/Banana_001.jpg",
+      "source_sha256": "cb0797fc663e7515c081690f5a6fe92af62dabc8eb4ca4e1c64ddf66b31f1f98"
+    },
+    {
+      "file": "fruit_cantaloupe.pgm",
+      "category": "Fruit",
+      "fine_class": "Cantaloupe",
+      "coarse_class": "Melon",
+      "fine_label": 11,
+      "coarse_label": 7,
+      "source_path": "test/Fruit/Melon/Cantaloupe/Cantaloupe_001.jpg",
+      "source_sha256": "9db3f91ee5544bde4b3cb733b8d8174a176e139258960828946de42bda334188"
+    },
+    {
+      "file": "fruit_conference.pgm",
+      "category": "Fruit",
+      "fine_class": "Conference",
+      "coarse_class": "Pear",
+      "fine_label": 21,
+      "coarse_label": 13,
+      "source_path": "test/Fruit/Pear/Conference/Conference_001.jpg",
+      "source_sha256": "d3db5669e6103ee76c36838916a1ea3ca3e05b25858ec1aff35b21b5beaf5364"
+    },
+    {
+      "file": "fruit_galia_melon.pgm",
+      "category": "Fruit",
+      "fine_class": "Galia-Melon",
+      "coarse_class": "Melon",
+      "fine_label": 12,
+      "coarse_label": 7,
+      "source_path": "test/Fruit/Melon/Galia-Melon/Galia-Melon_001.jpg",
+      "source_sha256": "965ed89878f6af7229b6f0aa454b672ef978afbce496b445d05108c0b4da2925"
+    },
+    {
+      "file": "fruit_golden_delicious.pgm",
+      "category": "Fruit",
+      "fine_class": "Golden-Delicious",
+      "coarse_class": "Apple",
+      "fine_label": 0,
+      "coarse_label": 0,
+      "source_path": "test/Fruit/Apple/Golden-Delicious/Golden-Delicious_001.jpg",
+      "source_sha256": "df7f8560332f0751f9c008c266e68cec6e331dfd42800136f0cdb882f74e39a8"
+    },
+    {
+      "file": "fruit_granny_smith.pgm",
+      "category": "Fruit",
+      "fine_class": "Granny-Smith",
+      "coarse_class": "Apple",
+      "fine_label": 1,
+      "coarse_label": 0,
+      "source_path": "test/Fruit/Apple/Granny-Smith/Granny-Smith_001.jpg",
+      "source_sha256": "7b027b6c9c5c168f0c0be30cfbb888a5b191031df74fbc1080d8110f6e163e18"
+    },
+    {
+      "file": "fruit_honeydew_melon.pgm",
+      "category": "Fruit",
+      "fine_class": "Honeydew-Melon",
+      "coarse_class": "Melon",
+      "fine_label": 13,
+      "coarse_label": 7,
+      "source_path": "test/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_001.jpg",
+      "source_sha256": "d7b72539d5ffe88dd41c2bf9856e2bc4cb6e610c75072c9a95f74ad84dc9e423"
+    },
+    {
+      "file": "fruit_kaiser.pgm",
+      "category": "Fruit",
+      "fine_class": "Kaiser",
+      "coarse_class": "Pear",
+      "fine_label": 22,
+      "coarse_label": 13,
+      "source_path": "test/Fruit/Pear/Kaiser/Kaiser_001.jpg",
+      "source_sha256": "0ff5f93437f08f4a8b18c427872a9f850a96fbf697688f85daf04174f2bfb015"
+    },
+    {
+      "file": "fruit_kiwi.pgm",
+      "category": "Fruit",
+      "fine_class": "Kiwi",
+      "coarse_class": "Fruit",
+      "fine_label": 7,
+      "coarse_label": 3,
+      "source_path": "test/Fruit/Kiwi/Kiwi_001.jpg",
+      "source_sha256": "43435cad0e66719b493c2447d8595b067cb90135dee7e7ac1bd806f96f215717"
+    },
+    {
+      "file": "fruit_lemon.pgm",
+      "category": "Fruit",
+      "fine_class": "Lemon",
+      "coarse_class": "Fruit",
+      "fine_label": 8,
+      "coarse_label": 4,
+      "source_path": "test/Fruit/Lemon/Lemon_001.jpg",
+      "source_sha256": "e64bf233ac900b7061484824c19bd4983af729c83d9fca56a52fe9a129b603ad"
+    },
+    {
+      "file": "fruit_lime.pgm",
+      "category": "Fruit",
+      "fine_class": "Lime",
+      "coarse_class": "Fruit",
+      "fine_label": 9,
+      "coarse_label": 5,
+      "source_path": "test/Fruit/Lime/Lime_001.jpg",
+      "source_sha256": "0cc034befe07592751806c5440b55f0ac38a4f468c85d522c37e18cae50bd3ae"
+    },
+    {
+      "file": "fruit_mango.pgm",
+      "category": "Fruit",
+      "fine_class": "Mango",
+      "coarse_class": "Fruit",
+      "fine_label": 10,
+      "coarse_label": 6,
+      "source_path": "test/Fruit/Mango/Mango_001.jpg",
+      "source_sha256": "6cef70d50438c3bb0c07f9b37ad0b7db0ac840c79b7b65e806452b173191067f"
+    },
+    {
+      "file": "fruit_nectarine.pgm",
+      "category": "Fruit",
+      "fine_class": "Nectarine",
+      "coarse_class": "Fruit",
+      "fine_label": 15,
+      "coarse_label": 8,
+      "source_path": "test/Fruit/Nectarine/Nectarine_001.jpg",
+      "source_sha256": "1dc0d4d0169743fd70dc7f3255f3991b39fdb4218c7abd099bb1ace545f6e92e"
+    },
+    {
+      "file": "fruit_orange.pgm",
+      "category": "Fruit",
+      "fine_class": "Orange",
+      "coarse_class": "Fruit",
+      "fine_label": 16,
+      "coarse_label": 9,
+      "source_path": "test/Fruit/Orange/Orange_001.jpg",
+      "source_sha256": "c6848d155f2d56954da24442417326689b1d405fd291784244ac5521edb6ad85"
+    },
+    {
+      "file": "fruit_papaya.pgm",
+      "category": "Fruit",
+      "fine_class": "Papaya",
+      "coarse_class": "Fruit",
+      "fine_label": 17,
+      "coarse_label": 10,
+      "source_path": "test/Fruit/Papaya/Papaya_001.jpg",
+      "source_sha256": "6901d607d2b5aced7fb247fbdb1bdf52226b91a71928bafebe1bb9241dc74e34"
+    },
+    {
+      "file": "fruit_passion_fruit.pgm",
+      "category": "Fruit",
+      "fine_class": "Passion-Fruit",
+      "coarse_class": "Fruit",
+      "fine_label": 18,
+      "coarse_label": 11,
+      "source_path": "test/Fruit/Passion-Fruit/Passion-Fruit_001.jpg",
+      "source_sha256": "838a54fcae4be3e1c5ab3231486f75dc830e2e20c39f79c2fd0b3566addd2605"
+    },
+    {
+      "file": "fruit_peach.pgm",
+      "category": "Fruit",
+      "fine_class": "Peach",
+      "coarse_class": "Fruit",
+      "fine_label": 19,
+      "coarse_label": 12,
+      "source_path": "test/Fruit/Peach/Peach_001.jpg",
+      "source_sha256": "08aee8254b8c7e3d2bcabd64039dd95642c0ec45b656e0e3d14f59d64cf8343c"
+    },
+    {
+      "file": "fruit_pineapple.pgm",
+      "category": "Fruit",
+      "fine_class": "Pineapple",
+      "coarse_class": "Fruit",
+      "fine_label": 23,
+      "coarse_label": 14,
+      "source_path": "test/Fruit/Pineapple/Pineapple_001.jpg",
+      "source_sha256": "9f9087f432690accd1a938fd495bbc119751b96f0a45b9c0c4d5b94539ab42e7"
+    },
+    {
+      "file": "fruit_pink_lady.pgm",
+      "category": "Fruit",
+      "fine_class": "Pink-Lady",
+      "coarse_class": "Apple",
+      "fine_label": 2,
+      "coarse_label": 0,
+      "source_path": "test/Fruit/Apple/Pink-Lady/Pink-Lady_001.jpg",
+      "source_sha256": "0934f8a3fad58156db6e42bc1857cf59a92726ce31a1a071baadad3823ae8107"
+    },
+    {
+      "file": "fruit_plum.pgm",
+      "category": "Fruit",
+      "fine_class": "Plum",
+      "coarse_class": "Fruit",
+      "fine_label": 24,
+      "coarse_label": 15,
+      "source_path": "test/Fruit/Plum/Plum_001.jpg",
+      "source_sha256": "8fdc312430313260b7bc708dd476592928fb5541b43b403a7af201d4be3a1f83"
+    },
+    {
+      "file": "fruit_pomegranate.pgm",
+      "category": "Fruit",
+      "fine_class": "Pomegranate",
+      "coarse_class": "Fruit",
+      "fine_label": 25,
+      "coarse_label": 16,
+      "source_path": "test/Fruit/Pomegranate/Pomegranate_001.jpg",
+      "source_sha256": "48f97a12449c24f258253dea811cf5acf5171c5350ae6cd620b9b24dfd557e37"
+    },
+    {
+      "file": "fruit_red_delicious.pgm",
+      "category": "Fruit",
+      "fine_class": "Red-Delicious",
+      "coarse_class": "Apple",
+      "fine_label": 3,
+      "coarse_label": 0,
+      "source_path": "test/Fruit/Apple/Red-Delicious/Red-Delicious_001.jpg",
+      "source_sha256": "ecf8145974ad30016682c65e3903712bc7ee63d50c4c95c8ea0e934247d592a3"
+    },
+    {
+      "file": "fruit_red_grapefruit.pgm",
+      "category": "Fruit",
+      "fine_class": "Red-Grapefruit",
+      "coarse_class": "Fruit",
+      "fine_label": 26,
+      "coarse_label": 17,
+      "source_path": "test/Fruit/Red-Grapefruit/Red-Grapefruit_001.jpg",
+      "source_sha256": "2b93ab545238360b3d96e0336280fe0dc7d15950f417b497ab2460d7174e5987"
+    },
+    {
+      "file": "fruit_royal_gala.pgm",
+      "category": "Fruit",
+      "fine_class": "Royal-Gala",
+      "coarse_class": "Apple",
+      "fine_label": 4,
+      "coarse_label": 0,
+      "source_path": "test/Fruit/Apple/Royal-Gala/Royal-Gala_001.jpg",
+      "source_sha256": "5d38f67b5a79ac862d3740fa6df2717a0dcac3b0e84bb5af246632f0579ef6dc"
+    },
+    {
+      "file": "fruit_satsumas.pgm",
+      "category": "Fruit",
+      "fine_class": "Satsumas",
+      "coarse_class": "Fruit",
+      "fine_label": 27,
+      "coarse_label": 18,
+      "source_path": "test/Fruit/Satsumas/Satsumas_001.jpg",
+      "source_sha256": "058d07490c678ceb32caf22e09cf7c81b3bde92a7dcb03f022380c9ca4ab357c"
+    },
+    {
+      "file": "fruit_watermelon.pgm",
+      "category": "Fruit",
+      "fine_class": "Watermelon",
+      "coarse_class": "Melon",
+      "fine_label": 14,
+      "coarse_label": 7,
+      "source_path": "test/Fruit/Melon/Watermelon/Watermelon_001.jpg",
+      "source_sha256": "f5e3649ee57c0fb92ef4613a87dcad3a10faa96fff70ce02da74853f57509271"
+    },
+    {
+      "file": "packages_alpro_blueberry_soyghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Alpro-Blueberry-Soyghurt",
+      "coarse_class": "Soyghurt",
+      "fine_label": 49,
+      "coarse_label": 25,
+      "source_path": "test/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_001.jpg",
+      "source_sha256": "b4d9b881261c8808b007d4a7f7736bad4d1500c04acf4e5ac5aad22a8b0b520a"
+    },
+    {
+      "file": "packages_alpro_fresh_soy_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Alpro-Fresh-Soy-Milk",
+      "coarse_class": "Soy-Milk",
+      "fine_label": 51,
+      "coarse_label": 26,
+      "source_path": "test/Packages/Soy-Milk/Alpro-Fresh-Soy-Milk/Alpro-Fresh-Soy-Milk_001.jpg",
+      "source_sha256": "e414129c8ac514432de0da25d0652c4aaffcd906a6df9b52551aebf35a295673"
+    },
+    {
+      "file": "packages_alpro_shelf_soy_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Alpro-Shelf-Soy-Milk",
+      "coarse_class": "Soy-Milk",
+      "fine_label": 52,
+      "coarse_label": 26,
+      "source_path": "test/Packages/Soy-Milk/Alpro-Shelf-Soy-Milk/Alpro-Shelf-Soy-Milk_001.jpg",
+      "source_sha256": "56c349d8e664638251f0b6197be5911c30bfb9dd8170e3a0f6b27410189d96c1"
+    },
+    {
+      "file": "packages_alpro_vanilla_soyghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Alpro-Vanilla-Soyghurt",
+      "coarse_class": "Soyghurt",
+      "fine_label": 50,
+      "coarse_label": 25,
+      "source_path": "test/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_001.jpg",
+      "source_sha256": "985dc28d0edb0f5b9c1ec7f604a83d660f8111aeb69dbb59b750e6ad5330e6b5"
+    },
+    {
+      "file": "packages_arla_ecological_medium_fat_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Ecological-Medium-Fat-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 38,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_001.jpg",
+      "source_sha256": "84ff61de8d1588e70bf51021d4d3d1a05cb3b2a0bbf97fbc04e18c37ecdc0186"
+    },
+    {
+      "file": "packages_arla_ecological_sour_cream.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Ecological-Sour-Cream",
+      "coarse_class": "Sour-Cream",
+      "fine_label": 46,
+      "coarse_label": 23,
+      "source_path": "test/Packages/Sour-Cream/Arla-Ecological-Sour-Cream/Arla-Ecological-Sour-Cream_001.jpg",
+      "source_sha256": "e59ed4735f54d47ff020e843c6115d155cee91388eaf0bc68dd842c03e34590a"
+    },
+    {
+      "file": "packages_arla_lactose_medium_fat_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Lactose-Medium-Fat-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 39,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Arla-Lactose-Medium-Fat-Milk/Arla-Lactose-Medium-Fat-Milk_001.jpg",
+      "source_sha256": "ebefe83c9f8af39b893276aa629d7cfe38e17ecdf68bedc8ac124efbd8ce950a"
+    },
+    {
+      "file": "packages_arla_medium_fat_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Medium-Fat-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 40,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_001.jpg",
+      "source_sha256": "d9d52e12dc8809e9cef15a8561e06b4ce50e959b8f1e43f8e34e4032af02815f"
+    },
+    {
+      "file": "packages_arla_mild_vanilla_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Mild-Vanilla-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 53,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_001.jpg",
+      "source_sha256": "9947452bfc0abcd4957bfd9389c278dd52c813f478d6a9b8c78cdd896ff0a7c8"
+    },
+    {
+      "file": "packages_arla_natural_mild_low_fat_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Natural-Mild-Low-Fat-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 54,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Arla-Natural-Mild-Low-Fat-Yoghurt/Arla-Natural-Mild-Low-Fat-Yoghurt_001.jpg",
+      "source_sha256": "d41c11f3c115b5c35db8aa03de0338ef0b8c6d2fa3508c26017727ba819a55b8"
+    },
+    {
+      "file": "packages_arla_natural_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Natural-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 55,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Arla-Natural-Yoghurt/Arla-Natural-Yoghurt_001.jpg",
+      "source_sha256": "aac8df86477d5f5ab4d58ce976be21191f57dfc986a17cfa7147474a9d222311"
+    },
+    {
+      "file": "packages_arla_sour_cream.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Sour-Cream",
+      "coarse_class": "Sour-Cream",
+      "fine_label": 47,
+      "coarse_label": 23,
+      "source_path": "test/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_001.jpg",
+      "source_sha256": "24108d2f34219ddf503cb277f9828558e41a6ef8018082122a77481827a45117"
+    },
+    {
+      "file": "packages_arla_sour_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Sour-Milk",
+      "coarse_class": "Sour-Milk",
+      "fine_label": 48,
+      "coarse_label": 24,
+      "source_path": "test/Packages/Sour-Milk/Arla-Sour-Milk/Arla-Sour-Milk_001.jpg",
+      "source_sha256": "3b27c05dd8a888de8f7fbce4889e3944c4a1b2ac248d89a14a33805e2e710e6a"
+    },
+    {
+      "file": "packages_arla_standard_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Arla-Standard-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 41,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_001.jpg",
+      "source_sha256": "4387af3ddb2a3ee4f7352fdbca190fb85b207bc6fc88eb92213ffb37a8922745"
+    },
+    {
+      "file": "packages_bravo_apple_juice.pgm",
+      "category": "Packages",
+      "fine_class": "Bravo-Apple-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 28,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_001.jpg",
+      "source_sha256": "744c3058a52037cb5b0a81c015aa43a1ccf2870695579a51f471376498dac9ed"
+    },
+    {
+      "file": "packages_bravo_orange_juice.pgm",
+      "category": "Packages",
+      "fine_class": "Bravo-Orange-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 29,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_001.jpg",
+      "source_sha256": "418a15ad061436676d2c333b9a0539a75a70caf75c18d86e3204cf6b9d3f925a"
+    },
+    {
+      "file": "packages_garant_ecological_medium_fat_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Garant-Ecological-Medium-Fat-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 42,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_001.jpg",
+      "source_sha256": "09323f9e7a746943696bcfffcc7956b2961e7978361867fae40b40fc575f6e45"
+    },
+    {
+      "file": "packages_garant_ecological_standard_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Garant-Ecological-Standard-Milk",
+      "coarse_class": "Milk",
+      "fine_label": 43,
+      "coarse_label": 20,
+      "source_path": "test/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_001.jpg",
+      "source_sha256": "fbc8cab2427f9bb2ab610925b88b22579807c1fa839275d8360b43675f1b4546"
+    },
+    {
+      "file": "packages_god_morgon_apple_juice.pgm",
+      "category": "Packages",
+      "fine_class": "God-Morgon-Apple-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 30,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_001.jpg",
+      "source_sha256": "8bcd319d75dd4d0cc5f852015e8272d7b22584f9526f282dc9f8841b756233ad"
+    },
+    {
+      "file": "packages_god_morgon_orange_juice.pgm",
+      "category": "Packages",
+      "fine_class": "God-Morgon-Orange-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 31,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_001.jpg",
+      "source_sha256": "41c7189747b037ba29275eb21c99837d61ed5b1da72d91ecfdafe299e2ecc6b2"
+    },
+    {
+      "file": "packages_god_morgon_orange_red_grapefruit_juice.pgm",
+      "category": "Packages",
+      "fine_class": "God-Morgon-Orange-Red-Grapefruit-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 32,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_001.jpg",
+      "source_sha256": "d70ea18dee87e263429c8507f61ad79e265afd9fd08f117ee2842ed56df106e1"
+    },
+    {
+      "file": "packages_god_morgon_red_grapefruit_juice.pgm",
+      "category": "Packages",
+      "fine_class": "God-Morgon-Red-Grapefruit-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 33,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_001.jpg",
+      "source_sha256": "dd462bf509593057afe8bc418279d6d628c1d72198e1991074beaa5b188383c7"
+    },
+    {
+      "file": "packages_oatly_natural_oatghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Oatly-Natural-Oatghurt",
+      "coarse_class": "Oatghurt",
+      "fine_label": 44,
+      "coarse_label": 21,
+      "source_path": "test/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_001.jpg",
+      "source_sha256": "fd90fbacf8a1829c660cd04abe16c9511918f7ec4cd8512f5287ba8a8d156abb"
+    },
+    {
+      "file": "packages_oatly_oat_milk.pgm",
+      "category": "Packages",
+      "fine_class": "Oatly-Oat-Milk",
+      "coarse_class": "Oat-Milk",
+      "fine_label": 45,
+      "coarse_label": 22,
+      "source_path": "test/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_001.jpg",
+      "source_sha256": "9242f2f63ef6a4f7310a8d79671bc0139a698782a7304c1729080d404ffbe84f"
+    },
+    {
+      "file": "packages_tropicana_apple_juice.pgm",
+      "category": "Packages",
+      "fine_class": "Tropicana-Apple-Juice",
+      "coarse_class": "Juice",
+      "fine_label": 34,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Tropicana-Apple-Juice/Tropicana-Apple-Juice_001.jpg",
+      "source_sha256": "9b10fcb0414664d583d17e31cdd688197e25fb95b83adf1df1e64c2f8df790e3"
+    },
+    {
+      "file": "packages_tropicana_golden_grapefruit.pgm",
+      "category": "Packages",
+      "fine_class": "Tropicana-Golden-Grapefruit",
+      "coarse_class": "Juice",
+      "fine_label": 35,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Tropicana-Golden-Grapefruit/Tropicana-Golden-Grapefruit_001.jpg",
+      "source_sha256": "b0a7fe87cb243d6c7ad3e741fb4307b5abd9a887de29cb5b1f084a7db4a81d46"
+    },
+    {
+      "file": "packages_tropicana_juice_smooth.pgm",
+      "category": "Packages",
+      "fine_class": "Tropicana-Juice-Smooth",
+      "coarse_class": "Juice",
+      "fine_label": 36,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Tropicana-Juice-Smooth/Tropicana-Juice-Smooth_001.jpg",
+      "source_sha256": "1251e54a75335cac972d9ba09d12f962a21d649dcb3bb088a229f0e0e6e3935c"
+    },
+    {
+      "file": "packages_tropicana_mandarin_morning.pgm",
+      "category": "Packages",
+      "fine_class": "Tropicana-Mandarin-Morning",
+      "coarse_class": "Juice",
+      "fine_label": 37,
+      "coarse_label": 19,
+      "source_path": "test/Packages/Juice/Tropicana-Mandarin-Morning/Tropicana-Mandarin-Morning_001.jpg",
+      "source_sha256": "7f9f2cec8bed99916a38bf0ce5760201478a021840dfefe1640c9926aeeddc56"
+    },
+    {
+      "file": "packages_valio_vanilla_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Valio-Vanilla-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 56,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_001.jpg",
+      "source_sha256": "4e26b83e528dec5dbfbc8abfd3818e10f38d5aa244470cd73f4d2ce6cdf00f5e"
+    },
+    {
+      "file": "packages_yoggi_strawberry_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Yoggi-Strawberry-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 57,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_001.jpg",
+      "source_sha256": "d189624640e42192d6e9dbdebfb2b56beae59253efb936a50d2796a095dc2ddb"
+    },
+    {
+      "file": "packages_yoggi_vanilla_yoghurt.pgm",
+      "category": "Packages",
+      "fine_class": "Yoggi-Vanilla-Yoghurt",
+      "coarse_class": "Yoghurt",
+      "fine_label": 58,
+      "coarse_label": 27,
+      "source_path": "test/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_001.jpg",
+      "source_sha256": "4bf4ae1b1d71d4af8791c479e1bdd9d5d98a90226ae9e080bdedb2469cc0a1c6"
+    },
+    {
+      "file": "vegetables_asparagus.pgm",
+      "category": "Vegetables",
+      "fine_class": "Asparagus",
+      "coarse_class": "Vegetables",
+      "fine_label": 59,
+      "coarse_label": 28,
+      "source_path": "test/Vegetables/Asparagus/Asparagus_001.jpg",
+      "source_sha256": "f4b67fbeeb077b475e23645b69429422ff47ec52d1cfb212d8f312d5c141247d"
+    },
+    {
+      "file": "vegetables_aubergine.pgm",
+      "category": "Vegetables",
+      "fine_class": "Aubergine",
+      "coarse_class": "Vegetables",
+      "fine_label": 60,
+      "coarse_label": 29,
+      "source_path": "test/Vegetables/Aubergine/Aubergine_001.jpg",
+      "source_sha256": "073ae82e3ae1a58ffaf1372df021a162fa99a68145683bef1b5c5d87d318a644"
+    },
+    {
+      "file": "vegetables_beef_tomato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Beef-Tomato",
+      "coarse_class": "Tomato",
+      "fine_label": 77,
+      "coarse_label": 41,
+      "source_path": "test/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_001.jpg",
+      "source_sha256": "68f60443c1429e7b3f40fd594f81774b4c55cade32416f2aa13ed524dc8a2a81"
+    },
+    {
+      "file": "vegetables_brown_cap_mushroom.pgm",
+      "category": "Vegetables",
+      "fine_class": "Brown-Cap-Mushroom",
+      "coarse_class": "Mushroom",
+      "fine_label": 67,
+      "coarse_label": 36,
+      "source_path": "test/Vegetables/Mushroom/Brown-Cap-Mushroom/Brown-Cap-Mushroom_001.jpg",
+      "source_sha256": "e21c353b2d778c2683bcb8c03beae77e67fc38517b8615f3186ea4b59f7e2a83"
+    },
+    {
+      "file": "vegetables_cabbage.pgm",
+      "category": "Vegetables",
+      "fine_class": "Cabbage",
+      "coarse_class": "Vegetables",
+      "fine_label": 61,
+      "coarse_label": 30,
+      "source_path": "test/Vegetables/Cabbage/Cabbage_001.jpg",
+      "source_sha256": "a2be847316440ed8c4431a256201635f800f154d475908f40d444ea292c32896"
+    },
+    {
+      "file": "vegetables_carrots.pgm",
+      "category": "Vegetables",
+      "fine_class": "Carrots",
+      "coarse_class": "Vegetables",
+      "fine_label": 62,
+      "coarse_label": 31,
+      "source_path": "test/Vegetables/Carrots/Carrots_001.jpg",
+      "source_sha256": "df01a557721fc0a3ec6fff201d99863a650d57f68258c67e9afabecd23297d0c"
+    },
+    {
+      "file": "vegetables_cucumber.pgm",
+      "category": "Vegetables",
+      "fine_class": "Cucumber",
+      "coarse_class": "Vegetables",
+      "fine_label": 63,
+      "coarse_label": 32,
+      "source_path": "test/Vegetables/Cucumber/Cucumber_001.jpg",
+      "source_sha256": "f34fd126440c729ce744be3fa4ab1b6176c4b39b3c594b9d7e3bb4c15f866efb"
+    },
+    {
+      "file": "vegetables_floury_potato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Floury-Potato",
+      "coarse_class": "Potato",
+      "fine_label": 73,
+      "coarse_label": 39,
+      "source_path": "test/Vegetables/Potato/Floury-Potato/Floury-Potato_001.jpg",
+      "source_sha256": "d3929d10d5612c4e8b7b5f087dd2775537be611b25cd0159514772006acc81bc"
+    },
+    {
+      "file": "vegetables_garlic.pgm",
+      "category": "Vegetables",
+      "fine_class": "Garlic",
+      "coarse_class": "Vegetables",
+      "fine_label": 64,
+      "coarse_label": 33,
+      "source_path": "test/Vegetables/Garlic/Garlic_001.jpg",
+      "source_sha256": "e668f06b4cf623cbb4de870a8de715ad15b766459613dd8a6a80385925949aef"
+    },
+    {
+      "file": "vegetables_ginger.pgm",
+      "category": "Vegetables",
+      "fine_class": "Ginger",
+      "coarse_class": "Vegetables",
+      "fine_label": 65,
+      "coarse_label": 34,
+      "source_path": "test/Vegetables/Ginger/Ginger_001.jpg",
+      "source_sha256": "97106f627ea5a547c55a04690d4afe7b54cbeb103550794818d83f64f5629148"
+    },
+    {
+      "file": "vegetables_green_bell_pepper.pgm",
+      "category": "Vegetables",
+      "fine_class": "Green-Bell-Pepper",
+      "coarse_class": "Pepper",
+      "fine_label": 69,
+      "coarse_label": 38,
+      "source_path": "test/Vegetables/Pepper/Green-Bell-Pepper/Green-Bell-Pepper_001.jpg",
+      "source_sha256": "4702f6968e059c7d2d921f2d565032a0bf64f8073f6f6f06ee92b2fcb2e58e3f"
+    },
+    {
+      "file": "vegetables_leek.pgm",
+      "category": "Vegetables",
+      "fine_class": "Leek",
+      "coarse_class": "Vegetables",
+      "fine_label": 66,
+      "coarse_label": 35,
+      "source_path": "test/Vegetables/Leek/Leek_001.jpg",
+      "source_sha256": "645ebef54584f61f01acde7837b2531f9648720f944fa8c88c35737d3bea2b5d"
+    },
+    {
+      "file": "vegetables_orange_bell_pepper.pgm",
+      "category": "Vegetables",
+      "fine_class": "Orange-Bell-Pepper",
+      "coarse_class": "Pepper",
+      "fine_label": 70,
+      "coarse_label": 38,
+      "source_path": "test/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_001.jpg",
+      "source_sha256": "aa849a74ce256fff84c62b42d9f2cdd3282354582164096e1de66002b85ea25e"
+    },
+    {
+      "file": "vegetables_red_beet.pgm",
+      "category": "Vegetables",
+      "fine_class": "Red-Beet",
+      "coarse_class": "Vegetables",
+      "fine_label": 76,
+      "coarse_label": 40,
+      "source_path": "test/Vegetables/Red-Beet/Red-Beet_001.jpg",
+      "source_sha256": "01adfc434160f611e6e50b0373c787a3cb21c8927849594dd35cf5e1da6fa845"
+    },
+    {
+      "file": "vegetables_red_bell_pepper.pgm",
+      "category": "Vegetables",
+      "fine_class": "Red-Bell-Pepper",
+      "coarse_class": "Pepper",
+      "fine_label": 71,
+      "coarse_label": 38,
+      "source_path": "test/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_001.jpg",
+      "source_sha256": "3fb034d8c1c1448fc067ddcf0763dcac3873b60a6e30f351dfe0792de6aad428"
+    },
+    {
+      "file": "vegetables_regular_tomato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Regular-Tomato",
+      "coarse_class": "Tomato",
+      "fine_label": 78,
+      "coarse_label": 41,
+      "source_path": "test/Vegetables/Tomato/Regular-Tomato/Regular-Tomato_001.jpg",
+      "source_sha256": "e7f38dcd6afe4fb881d3bd96f28b3d88392d7b583e1954831c5a5b65a0027a7a"
+    },
+    {
+      "file": "vegetables_solid_potato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Solid-Potato",
+      "coarse_class": "Potato",
+      "fine_label": 74,
+      "coarse_label": 39,
+      "source_path": "test/Vegetables/Potato/Solid-Potato/Solid-Potato_001.jpg",
+      "source_sha256": "25348c75c3aebe4acb0edca217fca35484b06a8486b2f75815fbf1f5847e0f75"
+    },
+    {
+      "file": "vegetables_sweet_potato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Sweet-Potato",
+      "coarse_class": "Potato",
+      "fine_label": 75,
+      "coarse_label": 39,
+      "source_path": "test/Vegetables/Potato/Sweet-Potato/Sweet-Potato_001.jpg",
+      "source_sha256": "f780e774fdcb0872b1ea368f4707c776a59287d1e22793e10bdf39c1ea0cd8d0"
+    },
+    {
+      "file": "vegetables_vine_tomato.pgm",
+      "category": "Vegetables",
+      "fine_class": "Vine-Tomato",
+      "coarse_class": "Tomato",
+      "fine_label": 79,
+      "coarse_label": 41,
+      "source_path": "test/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_001.jpg",
+      "source_sha256": "8ef9ad6e39df8f168c39266ff7f969f8f4beccf185ef214cab2945e5c0711682"
+    },
+    {
+      "file": "vegetables_yellow_bell_pepper.pgm",
+      "category": "Vegetables",
+      "fine_class": "Yellow-Bell-Pepper",
+      "coarse_class": "Pepper",
+      "fine_label": 72,
+      "coarse_label": 38,
+      "source_path": "test/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_001.jpg",
+      "source_sha256": "0332e96921fb7a599c7cc7467df4bb3b98a9a3731b4aa3a8f7a4c354f0198893"
+    },
+    {
+      "file": "vegetables_yellow_onion.pgm",
+      "category": "Vegetables",
+      "fine_class": "Yellow-Onion",
+      "coarse_class": "Onion",
+      "fine_label": 68,
+      "coarse_label": 37,
+      "source_path": "test/Vegetables/Onion/Yellow-Onion/Yellow-Onion_001.jpg",
+      "source_sha256": "1173ddcd0659ffcb447853048ae91ea8eeb52d574aa1be594ec6ab42c95cccf1"
+    },
+    {
+      "file": "vegetables_zucchini.pgm",
+      "category": "Vegetables",
+      "fine_class": "Zucchini",
+      "coarse_class": "Vegetables",
+      "fine_label": 80,
+      "coarse_label": 42,
+      "source_path": "test/Vegetables/Zucchini/Zucchini_001.jpg",
+      "source_sha256": "584a31ec2977b301d83b65748d9e816904992106274404292bd4bcd439540581"
+    }
+  ]
+}

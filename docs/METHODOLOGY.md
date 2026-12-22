@@ -85,9 +85,44 @@ is attributable.
 ## Reproducing
 
 ```bash
-python3 -m pytest tests/ -q     # 26 tests
-python3 eval/run_eval.py        # writes eval/results.json, prints table
+python3 -m pytest tests/ -q     # 38 tests
+python3 eval/run_eval.py        # synthetic; writes eval/results.json
+python3 eval/run_real_eval.py   # real photos/decision/drift; real_results.json
 ```
 
 Deterministic metrics (TP/FP/FN, precision, recall, IoU) reproduce
 exactly; runtime varies with hardware and load.
+
+## v0.2: real photos, decision cost, temporal drift
+
+**Dataset choice.** SKU-110K is the standard shelf-detection
+benchmark but is academic/non-commercial with no redistribution
+grant — not licence-clean for a public repo. The Grocery Store
+Dataset (Klasson et al., WACV 2019) is MIT-licensed; its cost is that
+it labels images by class with no bounding boxes. We accept that cost
+explicitly: real-photo evaluation reports failure-mode prevalence and
+audit workload, never precision/recall. Sample rule (fixed before
+seeing outputs): first test-split image per fine-grained class,
+81 images, grayscale 96×96 ASCII PGM, per-image source path + SHA-256
+in `data/real_sample/manifest.json`. The dataset's downloaded
+"iconic" images are excluded (different provenance).
+
+**Failure taxonomy** is defined a priori in operational terms
+(zero boxes / merged mass >60% of frame / fragmented >25 boxes /
+plausible) in `realdata.py`. "Plausible" is explicitly not "correct".
+
+**Variants** share v0.1 box filters (min_area scaled by pixel count
+for 96×96). Adaptive window 31 / offset 10 and closing radius 1 were
+chosen from the synthetic failure analysis, not tuned on the real
+sample; the real sample then *contradicted* closing, which is
+reported as a finding.
+
+**Decision cost** prices FP (auditor glance) vs FN (missed facing)
+in stated units with the ratio swept 1–20, because the ratio is a
+business choice. On synthetic data the cost is exact; on real photos
+only the audit-flag rate (workload) is measurable.
+
+**Temporal drift** ramps the synthetic brightness gradient 0→120
+over 7 steps on fixed layouts: validation against degradation over
+time, not just a same-day held-out set. Results:
+`docs/REAL_DATA_RESULTS.md`.

@@ -1,5 +1,7 @@
 # Evaluation results — shelf-vision-cv
 
+> v0.1 synthetic evaluation, preserved as measured. Real-data v0.2 results: `docs/REAL_DATA_RESULTS.md`.
+
 Measured 2026-12-22 by running `python3 eval/run_eval.py` three times
 (Python 3.12, shared/virtualised CPU). Deterministic metrics were
 identical across all three runs; runtime ranges below span the three

@@ -33,8 +33,8 @@
       "precision": 1.0,
       "recall": 0.9587,
       "mean_matched_iou": 0.9843,
-      "runtime_ms_per_image_mean": 78.68,
-      "runtime_ms_per_image_median": 77.9
+      "runtime_ms_per_image_mean": 77.98,
+      "runtime_ms_per_image_median": 77.38
     },
     {
       "condition": "noise_sigma_5",
@@ -45,8 +45,8 @@
       "precision": 1.0,
       "recall": 0.9971,
       "mean_matched_iou": 0.9776,
-      "runtime_ms_per_image_mean": 80.5,
-      "runtime_ms_per_image_median": 79.91
+      "runtime_ms_per_image_mean": 78.9,
+      "runtime_ms_per_image_median": 78.26
     },
     {
       "condition": "noise_sigma_15",
@@ -57,8 +57,8 @@
       "precision": 1.0,
       "recall": 1.0,
       "mean_matched_iou": 0.9777,
-      "runtime_ms_per_image_mean": 79.1,
-      "runtime_ms_per_image_median": 78.35
+      "runtime_ms_per_image_mean": 76.99,
+      "runtime_ms_per_image_median": 77.03
     },
     {
       "condition": "noise_sigma_30",
@@ -69,8 +69,8 @@
       "precision": 1.0,
       "recall": 1.0,
       "mean_matched_iou": 0.9682,
-      "runtime_ms_per_image_mean": 78.51,
-      "runtime_ms_per_image_median": 78.15
+      "runtime_ms_per_image_mean": 78.9,
+      "runtime_ms_per_image_median": 77.39
     },
     {
       "condition": "salt_1pct",
@@ -81,8 +81,8 @@
       "precision": 1.0,
       "recall": 0.9941,
       "mean_matched_iou": 0.9363,
-      "runtime_ms_per_image_mean": 80.97,
-      "runtime_ms_per_image_median": 80.02
+      "runtime_ms_per_image_mean": 81.65,
+      "runtime_ms_per_image_median": 78.78
     },
     {
       "condition": "occluders_2",
@@ -93,8 +93,8 @@
       "precision": 0.9817,
       "recall": 0.9499,
       "mean_matched_iou": 0.9695,
-      "runtime_ms_per_image_mean": 78.87,
-      "runtime_ms_per_image_median": 77.88
+      "runtime_ms_per_image_mean": 77.72,
+      "runtime_ms_per_image_median": 77.45
     },
     {
       "condition": "gradient_80",
@@ -105,8 +105,8 @@
       "precision": 1.0,
       "recall": 0.8614,
       "mean_matched_iou": 0.9686,
-      "runtime_ms_per_image_mean": 79.03,
-      "runtime_ms_per_image_median": 78.52
+      "runtime_ms_per_image_mean": 76.89,
+      "runtime_ms_per_image_median": 76.65
     }
   ]
 }
