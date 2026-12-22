@@ -22,5 +22,4 @@ Format follows Keep a Changelog; versions follow Semantic Versioning.
   `docs/REAL_DATA_RESULTS.md`). No box ground truth exists in the
   source; no real-photo accuracy is claimed.
 - Decision-cost sweep (FP glance vs FN missed facing) and temporal
-  lighting-drift validation. 12 new tests (38 total); CI runs the
-  real-data eval.
+  lighting-drift validation. 12 new tests (38 total).
