@@ -1,0 +1,9 @@
+{
+  "min_area": 120,
+  "min_width": 8,
+  "min_height": 10,
+  "max_area_fraction": 0.5,
+  "blur": true,
+  "iou_threshold": 0.5,
+  "template_threshold": 0.9
+}

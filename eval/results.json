@@ -1,0 +1,112 @@
+{
+  "dataset": "synthetic seeded shelf scenes (160x120, 3 rows)",
+  "iou_threshold": 0.5,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "results": [
+    {
+      "condition": "clean",
+      "images": 20,
+      "tp": 325,
+      "fp": 0,
+      "fn": 14,
+      "precision": 1.0,
+      "recall": 0.9587,
+      "mean_matched_iou": 0.9843,
+      "runtime_ms_per_image_mean": 78.68,
+      "runtime_ms_per_image_median": 77.9
+    },
+    {
+      "condition": "noise_sigma_5",
+      "images": 20,
+      "tp": 338,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9971,
+      "mean_matched_iou": 0.9776,
+      "runtime_ms_per_image_mean": 80.5,
+      "runtime_ms_per_image_median": 79.91
+    },
+    {
+      "condition": "noise_sigma_15",
+      "images": 20,
+      "tp": 339,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mean_matched_iou": 0.9777,
+      "runtime_ms_per_image_mean": 79.1,
+      "runtime_ms_per_image_median": 78.35
+    },
+    {
+      "condition": "noise_sigma_30",
+      "images": 20,
+      "tp": 339,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mean_matched_iou": 0.9682,
+      "runtime_ms_per_image_mean": 78.51,
+      "runtime_ms_per_image_median": 78.15
+    },
+    {
+      "condition": "salt_1pct",
+      "images": 20,
+      "tp": 337,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9941,
+      "mean_matched_iou": 0.9363,
+      "runtime_ms_per_image_mean": 80.97,
+      "runtime_ms_per_image_median": 80.02
+    },
+    {
+      "condition": "occluders_2",
+      "images": 20,
+      "tp": 322,
+      "fp": 6,
+      "fn": 17,
+      "precision": 0.9817,
+      "recall": 0.9499,
+      "mean_matched_iou": 0.9695,
+      "runtime_ms_per_image_mean": 78.87,
+      "runtime_ms_per_image_median": 77.88
+    },
+    {
+      "condition": "gradient_80",
+      "images": 20,
+      "tp": 292,
+      "fp": 0,
+      "fn": 47,
+      "precision": 1.0,
+      "recall": 0.8614,
+      "mean_matched_iou": 0.9686,
+      "runtime_ms_per_image_mean": 79.03,
+      "runtime_ms_per_image_median": 78.52
+    }
+  ]
+}
