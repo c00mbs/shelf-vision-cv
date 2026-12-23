@@ -162,5 +162,5 @@ packaging). Temporal lighting-drift sequence: Otsu recall rots
 
 ## License
 
-MIT — see `LICENSE`. Contributing: `CONTRIBUTING.md`. Security:
+Proprietary — versions released on or before December 23, 2026 were MIT-licensed (copies lawfully obtained remain under MIT); all later versions, builds, and add-ons are proprietary. See `LICENSE`. Contributing: `CONTRIBUTING.md`. Security:
 `SECURITY.md`. Changes: `CHANGELOG.md`.
